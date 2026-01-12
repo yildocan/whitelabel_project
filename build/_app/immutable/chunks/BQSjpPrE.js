@@ -1,0 +1,2 @@
+import"./CWj6FrbW.js";import"./CN51-NxK.js";import{t as i,a as l,B as m}from"./CqlBRJeJ.js";import{a as p,s as n,c}from"./B8N2HPOQ.js";import{p as r}from"./AjF_k_nX.js";var d=m('<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path></svg>');function g(o,s){let e=r(s,"className",8,"w-4 h-4"),a=r(s,"strokeWidth",8,"2");var t=d();i(()=>{p(t,"stroke-width",a()),n(t,0,c(e()))}),l(o,t)}export{g as P};
+//# sourceMappingURL=BQSjpPrE.js.map
